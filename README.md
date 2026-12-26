@@ -1,28 +1,14 @@
-## Hi there 👋
-
-<!--
-**khumeshkohale96-droid/khumeshkohale96-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <div align="center">
 
-# Hi, I'm Khumesh 👋
-
-### Computer Science Student | Exploring Software Development
+# Hi there, I'm Khumesh S Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
-  <img src="https://komarev.com/ghpvc/?username=khumeshkohale96-droid&style=flat&color=blue" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2FC%2B%2B+Developer;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate;Open+Source+Learner" alt="Typing SVG" />
 </a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=khumeshkohale96-droid&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+</p>
 
 </div>
 
@@ -30,71 +16,82 @@ Here are some ideas to get you started:
 
 ## About Me
 
-- 🎓 Computer Science student interested in building practical software.
-- 🌱 Learning programming fundamentals and exploring developer tools.
-- 💡 Interested in turning ideas into useful projects.
-- 📌 This profile is a work in progress — more projects will be added as I build them.
+I am **Khumesh S Kohale** from **Nagpur, Maharashtra**.
 
-## Skills & Tools
+I am currently working in the **C/C++ domain**, learning Git and GitHub through real project tasks. I recently contributed to the **ParkEase** project by adding a Cars / Bikes count feature and raised my first Pull Request.
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="52" height="52" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="52" height="52" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="58" height="52" />
-</p>
+- **Interests:** Programming, Problem Solving, and Software Development
+- **Current Focus:** C/C++, Git, and GitHub
+- **Goal:** To become a skilled software developer and continuously improve my coding skills
 
-*Tools and technologies I'm exploring; this is not a claim of professional proficiency.*
+---
 
-## Languages Used in My Public Repositories
+## Currently Learning
 
-Based on the two public repositories visible on my profile, GitHub currently detects **no programming-language files**. Both repositories currently contain empty `.txt` files, so a meaningful language percentage breakdown is not available yet.
+- C Programming
+- C++ Programming
+- Git and GitHub
+- Problem Solving
 
-Once source-code files are added, the language card below can populate automatically.
+---
+
+## Technical Skills
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khumeshkohale96-droid&layout=compact&theme=transparent&hide_border=true" alt="Most used languages (auto-updating)" />
+
+[C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+[C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+[Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+[VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
 </div>
 
-## GitHub Stats
+---
+
+## GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khumeshkohale96-droid&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="GitHub statistics (auto-updating; lifetime/public summary)" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=khumeshkohale96-droid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khumeshkohale96-droid&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=khumeshkohale96-droid&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
-### Previous Calendar Year — 2025
+---
 
-| Metric | 2025 result |
-|---|---:|
-| Stars earned on public repositories | **0** (checked public repositories) |
-| Commits | Not verifiable from the public profile data checked |
-| Pull requests (PRs) | Not verifiable from the public profile data checked |
-| Total contributions | Not verifiable from the public profile data checked |
+## Featured Projects
 
-**Note:** Commits and total contributions are different measures. The live stats card above is a profile-level summary and must not be read as the 2025 annual total. I have left unavailable annual figures unreported rather than guessing.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| ParkEase | Added Cars / Bikes count feature and raised a Pull Request | C/C++, Git, GitHub |
+| Coming Soon | More projects will be added as I learn and build | C/C++ |
 
-## First Contribution
+---
 
-My first public starter repository is [`MY-1st-Repo`](https://github.com/khumeshkohale96-droid/MY-1st-Repo). The exact date of my first contribution could not be verified from the public profile snapshot.
+## Connect With Me
 
-## Portfolio
+<div align="center">
 
-**Planned** — Build a personal developer portfolio website to introduce myself, showcase completed projects, and share ways to contact me.
+<a href="https://github.com/khumeshkohale96-droid">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/khumesh-kohale-797790404">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
-## E-commerce Project
-
-**Planned** — Build a beginner-friendly e-commerce application with product listings, product details, a shopping cart, and a basic checkout flow. The project will be added here after development begins.
-
-## Current Public Repositories
-
-- [`MY-1st-Repo`](https://github.com/khumeshkohale96-droid/MY-1st-Repo)
-- [`TASK1`](https://github.com/khumeshkohale96-droid/TASK1)
+</div>
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile!** ⭐
+### "First, solve the problem. Then, write the code."
+
+**Learn • Build • Innovate**
 
 </div>
