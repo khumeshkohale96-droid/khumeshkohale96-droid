@@ -3,7 +3,7 @@
 # Hi there, I'm Khumesh S Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2FC%2B%2B+Developer;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate;Open+Source+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate;Open+Source+Learner" alt="Typing SVG" />
 </a>
 
 <p>
@@ -18,11 +18,21 @@
 
 I am **Khumesh S Kohale** from **Nagpur, Maharashtra**.
 
-I am currently working in the **C/C++ domain**, learning Git and GitHub through real project tasks. I recently contributed to the **ParkEase** project by adding a Cars / Bikes count feature and raised my first Pull Request.
+I am currently working in the **C/C++ domain**, learning Git and GitHub through real project tasks. I am taking part in the **15 Days Dev Challenge 2026** by JIT ACM, contributing a new feature every day.
 
 - **Interests:** Programming, Problem Solving, and Software Development
 - **Current Focus:** C/C++, Git, and GitHub
 - **Goal:** To become a skilled software developer and continuously improve my coding skills
+
+---
+
+## 15 Days Dev Challenge 2026
+
+| Day | Project | Contribution | Pull Request |
+| --- | --- | --- | --- |
+| Day 1 | ParkEase | Cars / Bikes count feature | - |
+| Day 2 | BankLite | Highest balance report | [#8](https://github.com/jitacm/15-days-dev-c-cpp/pull/8) |
+| Day 3 | HotelDesk | Occupancy summary report | [#10](https://github.com/jitacm/15-days-dev-c-cpp/pull/10) |
 
 ---
 
@@ -39,11 +49,11 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 
 <div align="center">
 
-[C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-[C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-[Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-[GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-[VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
 
@@ -61,15 +71,6 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 <img src="https://streak-stats.demolab.com/?user=khumeshkohale96-droid&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
-
----
-
-## Featured Projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| ParkEase | Added Cars / Bikes count feature and raised a Pull Request | C/C++, Git, GitHub |
-| Coming Soon | More projects will be added as I learn and build | C/C++ |
 
 ---
 
