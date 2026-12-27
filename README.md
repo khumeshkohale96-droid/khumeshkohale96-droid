@@ -1,9 +1,10 @@
+Samajh gaya bhai, baki sab same, sirf About Me me tumhari nayi bio aur kuch extra achhi cheezein jod di hai. Ye pura final wala hai, ek baar me paste kar do:
 <div align="center">
 
 # 👋 Hi there, I'm Khumesh S Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate;Open+Source+Learner" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing SVG" />
 </a>
 
 <p>
@@ -15,15 +16,20 @@
 ---
 
 ## 🙋 About Me
+ Hello! I am **Khumesh S Kohale**, a **second-year Computer Science Engineering student** at **Jhulelal Institute of Technology, Nagpur**.
 
-I am **Khumesh S Kohale** from **Nagpur, Maharashtra**.
+💻 I am passionate about **programming, problem solving, and building real projects**. I believe the best way to learn is by building, so I keep working on real project tasks instead of only learning theory.
 
-I am currently working in the **C/C++ domain**, learning Git and GitHub through real project tasks. I am taking part in the **15 Days Dev Challenge 2026** by JIT ACM, contributing a new feature every day.
+🚀 Right now, I am taking part in the **15 Days Dev Challenge 2026** by JIT ACM, where I contribute a new feature to a real C/C++ project every day and raise a Pull Request for it.
 
-- 🔭 **Current Focus:** C/C++, Git, and GitHub
-- 🌱 **Currently Learning:** C, C++, Problem Solving
-- 🎯 **Goal:** To become a skilled software developer
-- 💡 **Interests:** Programming, Problem Solving, and Software Development
+- 🎓 **Education:** B.Tech in Computer Science Engineering, Jhulelal Institute of Technology, Nagpur
+- 🔭 **Currently Working On:** C/C++ projects and open source contributions
+- 🌱 **Currently Learning:** C, C++, Git, GitHub, and Problem Solving
+- 🛠️ **My Skills:** C, C++, Git, GitHub, VS Code
+- 💡 **My Interests:** Programming, Problem Solving, and Software Development
+- 🤝 **Open To:** Learning, collaborating, and contributing to projects
+- 🎯 **My Goal:** To become a skilled software developer, one project at a time
+- ⚡ **Fun Fact:** I learn best by building, breaking, and fixing things myself
 
 ---
 
@@ -88,6 +94,6 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 **Learn • Build • Innovate**
 
 </div>
-Ek baat pehle bata du: streak abhi *1* hi dikhega, kyunki wo tumhare kaam se banta hai, sajawat se nahi. Roz README me ek line jodoge to wo khud badhta jayega, Komal ke 3 ko paar karne me 3 din lagega.
-
-Paste karke commit kar do, phir profile ka photo bhejo. Aur ha, tumhara college aur year kya hai? Wo jod dunga to profile aur asli lagega.
+Aur side wali chhoti bio ye dal do profile settings me:
+🎓 Second-Year CSE Student @ Jhulelal Institute of Technology, Nagpur | 💻 C/C++ Developer | 🌱 Open Source Learner | 🚀 Building real projects every day
+Paste karke commit kar do, phir profile ka photo bhejo, Komal wale se compare karke dekhte hai ab kaun aage hai.
