@@ -1,6 +1,9 @@
+Samajh gaya bhai, Komal wala style chahiye: emoji wale heading, icons ki line, stats aur streak bade bade. Content tumhara hoga, sajawat usi jaisi.
+
+Ye pura copy karke README me paste kar do:
 <div align="center">
 
-# Hi there, I'm Khumesh S Kohale
+# 👋 Hi there, I'm Khumesh S Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate;Open+Source+Learner" alt="Typing SVG" />
@@ -14,19 +17,20 @@
 
 ---
 
-## About Me
+## 🙋 About Me
 
 I am **Khumesh S Kohale** from **Nagpur, Maharashtra**.
 
 I am currently working in the **C/C++ domain**, learning Git and GitHub through real project tasks. I am taking part in the **15 Days Dev Challenge 2026** by JIT ACM, contributing a new feature every day.
 
-- **Interests:** Programming, Problem Solving, and Software Development
-- **Current Focus:** C/C++, Git, and GitHub
-- **Goal:** To become a skilled software developer and continuously improve my coding skills
+- 🔭 **Current Focus:** C/C++, Git, and GitHub
+- 🌱 **Currently Learning:** C, C++, Problem Solving
+- 🎯 **Goal:** To become a skilled software developer
+- 💡 **Interests:** Programming, Problem Solving, and Software Development
 
 ---
 
-## 15 Days Dev Challenge 2026
+## 🏆 15 Days Dev Challenge 2026
 
 | Day | Project | Contribution | Pull Request |
 | --- | --- | --- | --- |
@@ -36,30 +40,17 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 
 ---
 
-## Currently Learning
-
-- C Programming
-- C++ Programming
-- Git and GitHub
-- Problem Solving
-
----
-
-## Technical Skills
+## 🛠️ Languages and Tools
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode" alt="Skills" />
 
 </div>
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -70,11 +61,15 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 
 <img src="https://streak-stats.demolab.com/?user=khumeshkohale96-droid&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=khumeshkohale96-droid&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+
 </div>
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
@@ -96,3 +91,6 @@ I am currently working in the **C/C++ domain**, learning Git and GitHub through 
 **Learn • Build • Innovate**
 
 </div>
+Ek baat pehle bata du: streak abhi *1* hi dikhega, kyunki wo tumhare kaam se banta hai, sajawat se nahi. Roz README me ek line jodoge to wo khud badhta jayega, Komal ke 3 ko paar karne me 3 din lagega.
+
+Paste karke commit kar do, phir profile ka photo bhejo. Aur ha, tumhara college aur year kya hai? Wo jod dunga to profile aur asli lagega.
