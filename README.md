@@ -1,6 +1,3 @@
-Samajh gaya bhai, Komal wala style chahiye: emoji wale heading, icons ki line, stats aur streak bade bade. Content tumhara hoga, sajawat usi jaisi.
-
-Ye pura copy karke README me paste kar do:
 <div align="center">
 
 # 👋 Hi there, I'm Khumesh S Kohale
