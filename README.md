@@ -1,7 +1,6 @@
-Samajh gaya bhai, baki sab same, sirf About Me me tumhari nayi bio aur kuch extra achhi cheezein jod di hai. Ye pura final wala hai, ek baar me paste kar do:
 <div align="center">
 
-# 👋 Hi there, I'm Khumesh S Kohale
+# 👋 Hi there, I'm Khumesh Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing SVG" />
