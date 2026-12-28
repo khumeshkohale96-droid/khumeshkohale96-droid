@@ -93,6 +93,3 @@
 **Learn • Build • Innovate**
 
 </div>
-Aur side wali chhoti bio ye dal do profile settings me:
-🎓 Second-Year CSE Student @ Jhulelal Institute of Technology, Nagpur | 💻 C/C++ Developer | 🌱 Open Source Learner | 🚀 Building real projects every day
-Paste karke commit kar do, phir profile ka photo bhejo, Komal wale se compare karke dekhte hai ab kaun aage hai.
