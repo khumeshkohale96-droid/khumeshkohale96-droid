@@ -15,7 +15,8 @@
 ---
 
 ## 🙋 About Me
- Hello! I am **Khumesh S Kohale**, a **second-year Computer Science Engineering student** at **Jhulelal Institute of Technology, Nagpur**.
+
+Hello! I am **Khumesh S Kohale**, a **second-year Computer Science Engineering student** at **Jhulelal Institute of Technology, Nagpur**.
 
 💻 I am passionate about **programming, problem solving, and building real projects**. I believe the best way to learn is by building, so I keep working on real project tasks instead of only learning theory.
 
@@ -39,6 +40,10 @@
 | Day 1 | ParkEase | Cars / Bikes count feature | - |
 | Day 2 | BankLite | Highest balance report | [#8](https://github.com/jitacm/15-days-dev-c-cpp/pull/8) |
 | Day 3 | HotelDesk | Occupancy summary report | [#10](https://github.com/jitacm/15-days-dev-c-cpp/pull/10) |
+| Day 4 | VoteTrack | Voter turnout report | - |
+| Day 5 | TextPad | Find text in document | - |
+| Day 6 | MemForge | Next Fit allocation strategy | - |
+| Day 6 | MemForge | Export memory report to file | - |
 
 ---
 
