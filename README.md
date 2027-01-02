@@ -3,11 +3,13 @@
 # 👋 Hi there, I'm Khumesh Kohale
 
 <a href="https://github.com/khumeshkohale96-droid">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;C%2FC%2B%2B+Developer;15+Days+Dev+Challenge+2026;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;C%2FC%2B%2B+Developer;Open+Source+Contributor;Learn+%E2%80%A2+Build+%E2%80%A2+Innovate" alt="Typing SVG" />
 </a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=khumeshkohale96-droid&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/15%20Days%20Dev%20Challenge-2026-blue?style=flat" alt="15 Days Dev Challenge 2026" />
+  <img src="https://img.shields.io/badge/Contributions-11%20Features-success?style=flat" alt="11 Features" />
 </p>
 
 </div>
@@ -16,36 +18,40 @@
 
 ## 🙋 About Me
 
-Hello! I am **Khumesh S Kohale**, a **second-year Computer Science Engineering student** at **Jhulelal Institute of Technology, Nagpur**.
-
-💻 I am passionate about **programming, problem solving, and building real projects**. I believe the best way to learn is by building, so I keep working on real project tasks instead of only learning theory.
-
-🚀 Right now, I am taking part in the **15 Days Dev Challenge 2026** by JIT ACM, where I contribute a new feature to a real C/C++ project every day and raise a Pull Request for it.
+Hello! I am **Khumesh S Kohale**, a second-year Computer Science Engineering student who loves building real projects instead of only learning theory.
+Right now, I am contributing to C/C++ projects in the **15 Days Dev Challenge 2026** by JIT ACM, adding a new feature and raising a Pull Request every day.
+I believe the best way to learn programming is simple: build it, break it, and fix it yourself.
 
 - 🎓 **Education:** B.Tech in Computer Science Engineering, Jhulelal Institute of Technology, Nagpur
 - 🔭 **Currently Working On:** C/C++ projects and open source contributions
-- 🌱 **Currently Learning:** C, C++, Git, GitHub, and Problem Solving
-- 🛠️ **My Skills:** C, C++, Git, GitHub, VS Code
-- 💡 **My Interests:** Programming, Problem Solving, and Software Development
-- 🤝 **Open To:** Learning, collaborating, and contributing to projects
-- 🎯 **My Goal:** To become a skilled software developer, one project at a time
-- ⚡ **Fun Fact:** I learn best by building, breaking, and fixing things myself
+- 🌱 **Currently Learning:** C, C++, Git, GitHub, and problem solving
+- 🛠️ **Skills:** C, C++, Git, GitHub, and VS Code
+- 🎯 **Goal:** To become a skilled software developer, one project at a time
 
 ---
 
 ## 🏆 15 Days Dev Challenge 2026
 
-| Day | Project | Contribution | Pull Request |
-| --- | --- | --- | --- |
-| Day 1 | ParkEase | Cars / Bikes count feature | - |
-| Day 2 | BankLite | Highest balance report | [#8](https://github.com/jitacm/15-days-dev-c-cpp/pull/8) |
-| Day 3 | HotelDesk | Occupancy summary report | [#10](https://github.com/jitacm/15-days-dev-c-cpp/pull/10) |
-| Day 4 | VoteTrack | Voter turnout report | - |
-| Day 5 | TextPad | Find text in document | - |
-| Day 6 | MemForge | Next Fit allocation strategy | - |
-| Day 6 | MemForge | Export memory report to file | - |
+<div align="center">
 
----
+| 🚀 Projects | ✨ Features Built | 🔥 Latest Work |
+| :---: | :---: | :---: |
+| **8** | **11** | **PixelLab Filters** |
+
+</div>
+
+| Project | What I Built |
+| --- | --- |
+| 🚗 **ParkEase** | Cars / Bikes count feature |
+| 🏦 **BankLite** | Highest balance report |
+| 🏨 **HotelDesk** | Occupancy summary report |
+| 🗳️ **VoteTrack** | Voter turnout report |
+| 📝 **TextPad** | Find text in document |
+| 🧠 **MemForge** | Next Fit allocation strategy • Export memory report to file |
+| ⚙️ **ProcessPilot** | SRTF (preemptive SJF) scheduler |
+| 🎨 **PixelLab** | Sepia filter • Threshold filter • Contrast adjustment |
+
+> 💡 Every feature above was built, tested, and submitted as a Pull Request.---
 
 ## 🛠️ Languages and Tools
 
